@@ -1,0 +1,84 @@
+{
+  "terms": [
+    {
+      "term": "amazon",
+      "score": 1200
+    },
+    {
+      "term": "apple",
+      "score": 1400
+    },
+    {
+      "term": "airpods",
+      "score": 700
+    },
+    {
+      "term": "amtrak",
+      "score": 350
+    },
+    {
+      "term": "bing",
+      "score": 900
+    },
+    {
+      "term": "best buy",
+      "score": 600
+    },
+    {
+      "term": "calendar",
+      "score": 500
+    },
+    {
+      "term": "camera",
+      "score": 650
+    },
+    {
+      "term": "car insurance",
+      "score": 1100
+    },
+    {
+      "term": "credit card",
+      "score": 1300
+    },
+    {
+      "term": "delta",
+      "score": 520
+    },
+    {
+      "term": "discord",
+      "score": 800
+    },
+    {
+      "term": "google",
+      "score": 1500
+    },
+    {
+      "term": "gmail",
+      "score": 1000
+    },
+    {
+      "term": "iphone 16",
+      "score": 950
+    },
+    {
+      "term": "ipad",
+      "score": 870
+    },
+    {
+      "term": "laptop",
+      "score": 1250
+    },
+    {
+      "term": "linkedin",
+      "score": 840
+    },
+    {
+      "term": "netflix",
+      "score": 1280
+    },
+    {
+      "term": "nike",
+      "score": 780
+    }
+  ]
+}

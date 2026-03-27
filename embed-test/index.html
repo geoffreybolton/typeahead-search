@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <title>Typeahead cross-origin test</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+</head>
+<body style="font-family: system-ui, sans-serif; padding: 24px;">
+<h2>Embed test (origin: http://localhost:8081)</h2>
+<div id="typeahead"></div>
+
+<!-- Load widget script from an alternate origin and port (Next.js server) -->
+<script src="http://localhost:3000/assets/js/typeahead-widget.js"></script>
+<script>
+    TypeaheadSearch.mount({
+        element: document.getElementById("typeahead"),
+        // Force API calls to go to the Next.js server (cross-origin handling)
+        apiBaseUrl: "http://localhost:3000"
+    });
+</script>
+</body>
+</html>

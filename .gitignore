@@ -1,0 +1,58 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+/public/dist/
+
+# testing
+coverage/
+
+# playwright
+test-results/
+playwright-report/
+blob-report/
+
+# eslint
+.eslintcache
+
+# next.js
+.next/
+/.swc/
+out/
+
+# production
+dist/
+build/
+
+# misc
+.DS_Store
+*.pem
+
+# IDEs and editors
+.idea/
+*.iml
+.vscode/
+
+# debug
+*.log
+*.log.*
+
+# local env files
+.env*
+!.env.example
+!.env.test
+
+# vercel
+.vercel
+
+# docker compose (local-only overrides)
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts

@@ -1,0 +1,49 @@
+{
+  "name": "typeahead-search",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:prod": "cross-env NEXT_TELEMETRY_DISABLED=1 NODE_ENV=production next build",
+    "start": "next start",
+    "start:prod": "cross-env NEXT_TELEMETRY_DISABLED=1 NODE_ENV=production next start",
+    "install:prod": "npm ci --omit=dev",
+    "lint": "next lint",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "e2e": "playwright test",
+    "e2e:ui": "playwright test --ui",
+    "widget:dev": "webpack serve --mode development --config webpack.widget.config.js",
+    "widget:build": "webpack --mode production --config webpack.widget.config.js"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.1",
+    "next": "14.2.35",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.12.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "cross-env": "^10.1.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.35",
+    "html-webpack-plugin": "^5.6.5",
+    "jest": "^30.2.0",
+    "ts-loader": "^9.5.4",
+    "typescript": "^5.4.0",
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "overrides": {
+    "@next/eslint-plugin-next": {
+      "glob": "^10.5.0"
+    }
+  }
+}
